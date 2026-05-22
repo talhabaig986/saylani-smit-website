@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani - About</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="fav.png" type="image/x-icon">
+
+    <script src="sliderengine/jquery.js"></script>
+    <script src="sliderengine/amazingslider.js"></script>
+    <link rel="stylesheet" type="text/css" href="sliderengine/amazingslider-1.css">
+    <script src="sliderengine/initslider-1.js"></script>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+
+    header{
+        background-color: darkcyan;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 10vh;
+        padding: 18px 25px;
+        font-size: 17px;
+    }
+
+    .logo{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav ul{
+        display: flex;
+        gap: 40px;
+        list-style-type: none;
+    }
+
+    li a{
+        text-decoration: none;
+        color: white;
+    }
+
+    .slider-section{
+        height: 90vh;
+        overflow: hidden;
+    }
+
+    .about-section{
+        padding: 45px 30px;
+        background-color: floralwhite;
+    }
+
+    .about-section h1{
+        text-align: center;
+        color: darkcyan;
+        font-size: 36px;
+        margin-bottom: 30px;
+        text-decoration: underline;
+    }
+
+    .about{
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about-img{
+        width: 40%;
+    }
+
+    .about-img img{
+        width: 100%;
+        height: 480px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .about-info{
+        width: 45%;
+        background-color: white;
+        padding: 18px;
+        border-radius: 8px;
+    }
+
+    .about-info h2{
+        color: darkcyan;
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+
+    .about-info h3{
+        color: #333;
+        margin-bottom: 15px;
+    }
+
+    .about-info p{
+        font-size: 17px;
+        line-height: 28px;
+        color: #333;
+        margin-bottom: 12px;
+    }
+
+    footer{
+        min-height: 25vh;
+        background-color: darkcyan;
+        color: white;
+    }
+
+    footer p{
+        text-align: center;
+        font-size: 15px;
+        padding-top: 60px;
+    }
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="smit logo.png" alt="logo" height="30" width="40">
+            <h2>Saylani Mass IT.</h2>
+        </div>
+
+        <nav>
+            <ul>
+<li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+<li><a href="#"><i class="fa-solid fa-circle-info"></i> About</a></li>
+<li><a href="gallery.html#gallery"><i class="fa-solid fa-image"></i> Gallery</a></li>
+<li><a href="contact.html#contact"><i class="fa-solid fa-phone"></i> Contact Us</a></li>
+<li><a href="services.html#service"><i class="fa-solid fa-hand-holding-heart"></i> Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="slider-section">
+            <div class="amazingslider-wrapper" id="amazingslider-wrapper-1" style="display:block;position:relative;max-width:100%;height:100%;margin:0 auto;">
+                <div class="amazingslider" id="amazingslider-1" style="display:block;position:relative;margin:0 auto;">
+                    <ul class="amazingslider-slides" style="display:none;">
+                        <li>
+                            <img src="images/Smit.png" />
+                        </li>
+
+                        <li>
+                            <img src="images/register.png" />
+                            <a href="https://www.saylanimit.com/enroll" target="_blank">
+                                <button class="amazingsliderbutton as-btn-navy-large">Enroll Now</button>
+                            </a>
+                        </li>
+
+                        <li>
+                            <img src="images/lms.png" />
+                            <a href="https://lms.saylanimit.com/login" target="_blank">
+                                <button class="amazingsliderbutton as-btn-navy-large">Click Here!</button>
+                            </a>
+                        </li>
+
+                        <li>
+                            <img src="images/you.png" />
+                            <a href="https://www.youtube.com/@SaylaniMassITTraining" target="_blank">
+                                <button class="amazingsliderbutton as-btn-navy-large">Youtube Channel</button>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <ul class="amazingslider-thumbnails" style="display:none;">
+                        <li><img src="images/Smit-tn.png" /></li>
+                        <li><img src="images/register-tn.png" /></li>
+                        <li><img src="images/lms-tn.png" /></li>
+                        <li><img src="images/you-tn.png" /></li>
+                    </ul>
+
+                    <div class="amazingslider-engine">
+                        <a href="http://amazingslider.com" title="Responsive jQuery Image Slideshow">Responsive jQuery Image Slideshow</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section" id="about">
+            <h1>About</h1>
+
+            <div class="about">
+
+                <div class="about-img">
+                    <img src="founder.jpg" alt="Maulana Bashir Farooq Qadri">
+                </div>
+
+                <div class="about-info">
+                    <h2>Maulana Muhammad Bashir Farooq Qadri</h2>
+                    <h3>Founder & Chairman - Saylani Welfare International Trust</h3>
+
+                    <p>
+                        Maulana Muhammad Bashir Farooq Qadri is the founder and chairman of Saylani Welfare International Trust.
+                        Saylani Welfare was founded in May 1999 and is working for social welfare, food support, education,
+                        healthcare and different humanitarian services.
+                    </p>
+
+                    <p>
+                        Saylani Welfare is known for helping needy people and providing services in different fields.
+                        Saylani Mass IT Training is also one of its important education projects, where students learn
+                        modern IT skills for a better future.
+                    </p>
+
+                    <p>
+                        The mission of Saylani is to serve humanity and support people through food, education,
+                        health and skill development programs.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; Copyright 2026. All Rights Reserved | Design By Talha BaiG😎</p>
+    </footer>
+
+</body>
+</html>
